@@ -1,0 +1,2 @@
+# Hakiz-ai
+Haksız ai
